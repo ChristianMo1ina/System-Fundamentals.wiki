@@ -1,0 +1,12 @@
+Storage methods are an important part of a computer as managing storage allows you to manage and optimize the amount of storage you have, letting you make the most of your storage if there is a limited amount of it. 
+Contiguous allocation is a method that makes sure a file is small enough to be stored on the drive as this method uses things such as, on a physical disk the tracks of the physical disk are made to be segmented and managed to optimize storage size. 
+Linked listed allocation is a method in which each file block is associated with a pointer to a different block, using link listed files is a common method that keeps all files allocated and allows them to be managed as a singular block of files. 
+Segment based allocation is a table concept that allows you to allocate multiple blocks and use a begin block and end block pairs to indicate the beginning and end of a segment. These are just a few examples of storage methods and how they are used in real life and real computer systems.
+
+A hard drive is a storage device that is used by running a physical hard disk and has a c-keg that spins on the disk and imprints the data onto the disk, this is a somewhat dated storage method and had been outperformed by many different storage devices but hard disk storage is cheapest for the money. 
+
+An ssd is a drive that uses no moving parts to hold storage, this device has a dram chip which functions as onboard memory to transfer data faster than a hard drive. Using a hard drive there is a limit to how fast you can move the c-keg as there is a physical limit, while an ssd has a much higher limit as the dram chip allows the data transfer to go exponentially faster. 
+
+I have used cloud storage in the past but my preference is always going to be local physical storage, as with cloud storage there is no telling where your data is going to be stored, where with physical storage I can assign the data to one drive and have the closure as to where my data is being stored. I can even carry it on me at all times if I wanted to but having the physical storage is a more secure option for me.
+ 
+I prefer RAID 0 even though there is the chance of one drive failing that could result in all the drives having data corruption as there are flaws to the system. But, for what I'm doing RAID 0 is just the best for me, having the drives work together as one and have the storage as one big storage drive, as there is increases in performance and longevity but with the risks of the file corruption. 
